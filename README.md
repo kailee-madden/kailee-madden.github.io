@@ -1,73 +1,24 @@
-# Kailee Website
+# Kailee Madden’s portfolio
 
-A clean, modern personal website built with semantic HTML and vanilla JavaScript. All content is easily editable through a single JSON file.
+This is a static GitHub Pages site with no build step. All content and links work without JavaScript.
 
-## Quick Start
+## Local preview
 
-Edit `data.json` to update your website so it has accurate information that is relevant to you.
+From the repository root, run
 
-For example, replace the text in the `summary` field:
-
-```json
-{
-  "summary": "Your summary text here..."
-}
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-## 📁 Project Structure
+Open [the local homepage](http://127.0.0.1:8000/) and refresh after editing. Press Ctrl+C to stop the server.
 
-```
-.
-├── index.html           # Main HTML structure (no content here!)
-├── styles.css           # All styling and responsive design
-├── app.js              # Loads data.json and populates page
-├── data.json           # ✨ All your content goes here ✨
-├── README.md           # This file
-├── images/             # Your images folder
-│   └── IMG_5388.png    # Your profile photo
-└── pdf/                # Your PDFs folder
-    ├── Kailee.Madden.SeniorSoftwareEngineer.Resume.pdf
-    ├── Madden.Thesis19.pdf
-    └── An Introduction to Topological Data Analysis.pdf
-```
+## Editing
 
-## Design Customization
+- Edit the page text, headings, and links in `index.html`. Keep the title, description, and social preview metadata in sync.
+- Place public images in `images/` and documents in `pdf/`. Use relative links, descriptive alt text, and clear PDF labels.
+- Edit `styles.css` for layout and colors. It loads after Pico CSS.
+- `app.js` adds the dark mode button and remembers the chosen theme in local storage. Clear the site's `theme` key and reload to follow the system again.
 
-Edit the `styles.css` to customize colors, fonts, spacing, and layout. 
+Before publishing, check the links and keyboard navigation, preview both themes on wide and narrow screens, and reload with JavaScript disabled. Run `node --check app.js` after script changes if Node.js is installed.
 
-## Deployment
-
-This website is ready to deploy to any static hosting service, but was designed with GitHub Pages in mind. If you are unfamiliar, with GitHub Pages you can push your changes to GitHub and the website (at github.io) will update automatically. 
-
-## Development
-
-### Local Testing
-
-You need a local server to test
-
-```bash
-# Python 3
-python -m http.server 8000
-
-# Node.js
-npx http-server
-```
-
-Then visit `http://localhost:8000` in your browser.
-
-### JSON Format Validation
-
-Make sure `data.json` is valid JSON:
-- Use double quotes for strings
-- No trailing commas
-- All braces and brackets must match
-
-Online validator: [jsonlint.com](https://www.jsonlint.com)
-
-## Tips
-
-- Keep your profile image around 300x300px for best performance
-- Use relative paths for PDFs (e.g., `pdf/filename.pdf`)
-
-
-
+Confirm the publishing source in the repository’s GitHub Pages settings before deploying.

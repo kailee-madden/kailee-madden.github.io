@@ -2,20 +2,22 @@
    Theme & Colors
    ====================== */
 :root {
-  --accent: #0066ff;
-  --text: #1a1a1a;
-  --text-muted: #555555;
-  --border: #e0e0e0;
-  --bg: #ffffff;
-  --bg-hover: #f8f8f8;
+  color-scheme: light dark;
+  --accent: light-dark(#005bcc, #82baff);
+  --text: light-dark(#1a1a1a, #ffffff);
+  --text-muted: light-dark(#555555, #aaaaaa);
+  --border: light-dark(#e0e0e0, #333333);
+  --bg: light-dark(#ffffff, #0a0a0a);
+  --bg-hover: light-dark(#f8f8f8, #1a1a1a);
+  background-color: var(--bg);
 }
 
-body[data-theme="dark"] {
-  --text: #ffffff;
-  --text-muted: #aaaaaa;
-  --border: #333333;
-  --bg: #0a0a0a;
-  --bg-hover: #1a1a1a;
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
 }
 
 /* ======================
@@ -80,14 +82,16 @@ p {
   line-height: 1.6;
 }
 
-a {
+a, a:hover, a:focus {
   color: var(--accent);
-  text-decoration: none;
-  transition: opacity 0.2s ease;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
-a:hover {
-  opacity: 0.7;
+a:focus-visible,
+.theme-toggle:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
 }
 
 ul {
@@ -148,42 +152,31 @@ header {
 
 .contact-links {
   display: flex;
-  gap: 24px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 8px 20px;
   align-items: center;
 }
 
-.contact-links a,
-.contact-links button {
+.contact-links a {
   font-size: 0.9rem;
   font-weight: 500;
-  color: var(--accent);
 }
 
 .theme-toggle {
-  position: absolute;
-  top: 50%;
-  right: 32px;
-  transform: translateY(-50%);
-  background: none;
-  border: none;
+  width: auto;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px 12px;
+  background: var(--bg);
+  border: 1px solid var(--text-muted);
+  color: var(--text);
   font-size: 0.9rem;
-  cursor: pointer;
-  padding: 0;
-  transition: opacity 0.2s ease;
-  color: var(--text-muted);
-  line-height: 1;
-  display: inline-block;
 }
 
-.theme-toggle:hover {
-  opacity: 0.7;
-}
-
-.theme-toggle:focus,
-.theme-toggle:focus-visible,
-.theme-toggle:active {
-  outline: none;
-  box-shadow: none;
+.theme-toggle[aria-pressed="true"] {
+  background: var(--text);
+  color: var(--bg);
 }
 
 /* ======================
@@ -214,6 +207,7 @@ main {
 }
 
 .info-block ul {
+  padding-inline-start: 1.25em;
   display: flex;
   flex-direction: column;
   gap: 20px;
@@ -248,49 +242,20 @@ main {
 }
 
 .items-grid a {
-  display: flex;
-  gap: 12px;
-  padding: 14px 14px;
+  display: block;
+  padding: 14px;
   border: 1px solid var(--border);
   border-radius: 6px;
-  background-color: var(--bg);
-  transition: all 0.2s ease;
   color: var(--text);
-  text-decoration: none;
+  text-decoration-color: var(--accent);
+  font-weight: 500;
+  font-size: 0.95rem;
+  line-height: 1.5;
 }
 
 .items-grid a:hover {
   background-color: var(--bg-hover);
   border-color: var(--text-muted);
-  transform: translateX(2px);
-}
-
-.grid-item-icon {
-  min-width: 16px;
-  min-height: 16px;
-  color: var(--accent);
-  flex-shrink: 0;
-  margin-top: 2px;
-}
-
-.grid-item-text span {
-  display: block;
-  font-weight: 500;
-  color: var(--text);
-  font-size: 0.95rem;
-  line-height: 1.5;
-}
-
-/* ======================
-   Footer
-   ====================== */
-footer {
-  border-top: 1px solid var(--border);
-  padding: 32px 0;
-  margin-top: 80px;
-  text-align: center;
-  font-size: 0.8rem;
-  color: var(--text-muted);
 }
 
 /* ======================
@@ -298,79 +263,22 @@ footer {
    ====================== */
 @media (max-width: 768px) {
   .container {
-    padding: 0 24px;
-  }
-
-  header {
-    padding: 32px 0 24px;
-  }
-
-  .header-top {
-    flex-direction: column;
-    gap: 16px;
-  }
-
-  .profile-image {
-    width: 64px;
-    height: 64px;
-  }
-
-  h1 {
-    font-size: 1.3rem;
-  }
-
-  .contact-links {
-    gap: 20px;
-  }
-
-  .info-block,
-  .featured-block {
-    margin-bottom: 40px;
-  }
-}
-
-@media (max-width: 480px) {
-  .container {
     padding: 0 20px;
   }
 
-  header {
-    padding: 40px 0 32px;
-  }
-
-  h1 {
-    font-size: 1.75rem;
-  }
-
-  .tagline {
-    font-size: 1rem;
-  }
-
-  .profile-image {
-    width: 100px;
-    height: 100px;
+  .header-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
   }
 
   .contact-links {
-    flex-direction: column;
-    gap: 12px;
-    align-items: center;
+    justify-content: center;
   }
 
-  .contact-links a {
-    font-size: 0.9rem;
-  }
-
-  .intro {
-    font-size: 1rem;
+  .intro,
+  .info-block,
+  .featured-block {
     margin-bottom: 40px;
-  }
-
-  .content-grid {
-    gap: 48px;
-  }
-
-  .main-content {
-    gap: 48px;
   }
 }

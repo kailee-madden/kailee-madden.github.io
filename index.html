@@ -3,58 +3,69 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Kailee Madden - Senior Software Engineer" />
   <title>Kailee Madden - Senior Software Engineer</title>
+  <meta name="description" content="Kailee Madden is a senior software engineer building scalable, secure backend systems in AWS and Azure. Explore her work, education, and writing." />
+  <link rel="canonical" href="https://kailee-madden.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kailee-madden.github.io/" />
+  <meta property="og:title" content="Kailee Madden - Senior Software Engineer" />
+  <meta property="og:description" content="Kailee Madden is a senior software engineer building scalable, secure backend systems in AWS and Azure. Explore her work, education, and writing." />
+  <meta name="twitter:card" content="summary" />
+  <script src="app.js"></script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header>
-    <div class="container">
-      <div class="header-content">
-        <img id="profile-image" src="" alt="Profile photo" class="profile-image" />
-        <div class="header-info">
-          <h1 id="profile-name">Loading...</h1>
-          <p id="profile-title" class="tagline">Loading...</p>
-          <nav class="contact-links">
-            <a id="contact-email" href="mailto:">Email</a>
-            <a id="contact-github" href="#" target="_blank">GitHub</a>
-            <a id="contact-linkedin" href="#" target="_blank">LinkedIn</a>
-            <a id="resume-btn" href="#" download>Resume</a>
-          </nav>
-        </div>
+    <div class="container header-content">
+      <img src="images/IMG_5388.png" alt="Kailee Madden" width="80" height="80" class="profile-image" />
+      <div class="header-info">
+        <h1>Kailee Madden</h1>
+        <p class="tagline">Senior Software Engineer</p>
+        <nav class="contact-links" aria-label="Contact and resume">
+          <a href="mailto:kailee.madden@gmail.com">Email</a>
+          <a href="https://github.com/kailee-madden">GitHub</a>
+          <a href="https://www.linkedin.com/in/kailee-madden-b28ab6b9/">LinkedIn</a>
+          <a href="pdf/KaileeMadden.SeniorSoftwareEngineer.Resume.2026.pdf" download>Resume (PDF)</a>
+        </nav>
       </div>
-      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
-        ◐
-      </button>
+      <button type="button" class="theme-toggle" hidden>Dark mode</button>
     </div>
   </header>
 
   <main>
     <div class="container">
-      <section class="intro">
-        <p id="summary">Loading...</p>
-      </section>
+      <p class="intro">I'm a backend-focused senior engineer building scalable, secure systems in AWS and Azure. I've led the development of cloud-native APIs, serverless apps, and real-time data platforms used by 100k+ users daily. I'm passionate about clean architecture, performance, and user value.</p>
 
       <section class="info-block">
         <h2>Education</h2>
-        <ul id="education-list"></ul>
+        <ul>
+          <li>
+            <strong>Master of Science in Computational Science, Mathematics and Engineering</strong>
+            <span class="school">University of California San Diego</span>
+          </li>
+          <li>
+            <strong>Bachelor of Arts in Mathematics and History</strong>
+            <span class="school">University of Notre Dame</span>
+          </li>
+        </ul>
       </section>
 
       <section class="featured-block">
         <h2>Featured Work</h2>
-        <div id="projects-grid" class="items-grid"></div>
+        <div class="items-grid">
+          <a href="https://github.com/kailee-madden/Deloitte-2021-Blockchain-Hackathon">Deloitte Hackathon Winner – Secure Image Verification on Blockchain</a>
+        </div>
       </section>
 
       <section class="featured-block">
         <h2>Writing</h2>
-        <div id="writing-grid" class="items-grid"></div>
+        <div class="items-grid">
+          <a href="pdf/Madden.Thesis19.pdf">Gödel's Incompleteness Theorems – Senior Thesis (PDF)</a>
+          <a href="pdf/An%20Introduction%20to%20Topological%20Data%20Analysis.pdf">Intro to Topological Data Analysis – Published at Deloitte (PDF)</a>
+        </div>
       </section>
     </div>
   </main>
-
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <script src="app.js"></script>
 </body>
 </html>
-
