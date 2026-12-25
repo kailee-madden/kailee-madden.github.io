@@ -16,7 +16,7 @@ Open [the local homepage](http://127.0.0.1:8000/) and refresh after editing. Pre
 
 - Edit the page text, headings, and links in `index.html`. Keep the title, description, and social preview metadata in sync.
 - Place public images in `images/` and documents in `pdf/`. Use relative links, descriptive alt text, and clear PDF labels.
-- Edit `styles.css` for layout and colors. It loads after Pico CSS.
+- Edit `styles.css` for layout and colors. All styles and fonts are local to the site or device.
 - `app.js` adds the dark mode button and remembers the chosen theme in local storage. Clear the site's `theme` key and reload to follow the system again.
 
 Before publishing, check the links and keyboard navigation, preview both themes on wide and narrow screens, and reload with JavaScript disabled. Run `node --check app.js` after script changes if Node.js is installed.
