@@ -8,7 +8,6 @@
   --text-muted: light-dark(#555555, #aaaaaa);
   --border: light-dark(#e0e0e0, #333333);
   --bg: light-dark(#ffffff, #0a0a0a);
-  --bg-hover: light-dark(#f8f8f8, #1a1a1a);
   background-color: var(--bg);
 }
 
@@ -232,30 +231,8 @@ main {
   font-size: 0.85rem;
 }
 
-/* ======================
-   Grid Items
-   ====================== */
-.items-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 12px;
-}
-
-.items-grid a {
-  display: block;
-  padding: 14px;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  color: var(--text);
-  text-decoration-color: var(--accent);
-  font-weight: 500;
-  font-size: 0.95rem;
-  line-height: 1.5;
-}
-
-.items-grid a:hover {
-  background-color: var(--bg-hover);
-  border-color: var(--text-muted);
+.featured-block p + h3 {
+  margin-top: 24px;
 }
 
 /* ======================
