@@ -12,33 +12,40 @@
   <meta property="og:description" content="Kailee Madden leads a backend and infrastructure team at Atrius, where she builds indoor mapping software and AI tools for engineers." />
   <meta name="twitter:card" content="summary" />
   <script src="app.js"></script>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header>
-    <div class="container header-content">
-      <img src="images/IMG_5388.png" alt="Kailee Madden" width="80" height="80" class="profile-image" />
-      <div class="header-info">
+    <div class="masthead">
+      <svg aria-hidden="true" width="52" height="24" viewBox="0 0 52 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M2 8 q6 -7 12 0 t12 0 t12 0 t12 0 M2 16 q6 -7 12 0 t12 0 t12 0 t12 0" />
+      </svg>
+      <button type="button" class="theme-toggle" hidden>
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+          <path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z" />
+        </svg>
+        Dark mode
+      </button>
+    </div>
+    <div class="introduction">
+      <img src="images/IMG_5388.png" alt="Kailee Madden" width="1286" height="1353" class="profile-image" />
+      <div>
         <h1>Kailee Madden</h1>
         <p class="tagline">Lead Software Engineer &amp; Engineering Team Lead</p>
+        <p class="intro">I’m a software engineer and former technical consultant. These days I lead an engineering team at Atrius, where I split my time between building software and figuring out what we should build next.</p>
         <nav class="contact-links" aria-label="Contact">
           <a href="mailto:kailee.madden@gmail.com">Email</a>
           <a href="https://github.com/kailee-madden">GitHub</a>
           <a href="https://www.linkedin.com/in/kaileemadden/">LinkedIn</a>
         </nav>
       </div>
-      <button type="button" class="theme-toggle" hidden>Dark mode</button>
     </div>
   </header>
 
   <main>
-    <div class="container">
-      <p class="intro">I’m a software engineer and former technical consultant. These days I lead an engineering team at Atrius, where I split my time between building software and figuring out what we should build next.</p>
-
-      <section class="featured-block">
-        <h2>Selected work</h2>
-
+    <section>
+      <h2>Selected work</h2>
+      <div>
         <h3>Private venue maps</h3>
         <p>After hearing directly from customers at an industry conference about the need for private venue maps, I advocated for the feature and redesigned the mapping backend to restrict access to authorized users.</p>
 
@@ -50,35 +57,41 @@
 
         <h3>Engineering and product leadership</h3>
         <p>As team lead, I partner with product and design to shape our roadmap and quarterly priorities, incorporating feedback from customers, sales, and customer success while remaining hands-on in technical design, development, and mentoring.</p>
-      </section>
+      </div>
+    </section>
 
-      <section class="featured-block">
-        <h2>Independent projects</h2>
-
+    <section>
+      <h2>Independent projects</h2>
+      <div>
         <h3>Occasion Reminder</h3>
         <p>I built this iOS app in Swift to keep track of important dates and notes about the people in my life, with individual profiles, recurring occasions, and customizable reminders.</p>
 
         <h3><a href="https://github.com/kailee-madden/FFT-and-Wave-Forecasting">Ocean Wave Forecasting</a></h3>
         <p>Combining my interests in surfing and computational mathematics, I implemented a fast Fourier transform from scratch to explore how frequency analysis can distinguish ocean swell from locally generated wind waves.</p>
-      </section>
+      </div>
+    </section>
 
-      <section class="featured-block">
-        <h2>Research and writing</h2>
-
+    <section>
+      <h2>Research and writing</h2>
+      <div>
         <h3><a href="pdf/Madden.Thesis19.pdf">Gödel’s incompleteness theorems and the debate over AI (PDF)</a></h3>
         <p>My 2019 history honors thesis at Notre Dame traces how Gödel’s work on the limits of mathematical proof shaped the debate over whether machines can think.</p>
 
         <h3><a href="pdf/An%20Introduction%20to%20Topological%20Data%20Analysis.pdf">An Introduction to Topological Data Analysis (PDF)</a></h3>
         <p>In this article for Deloitte’s internal AI Journal, I explore how topology can reveal underlying patterns in complex datasets, using the classification of NBA players by playing style rather than traditional positions as an example.</p>
-      </section>
+      </div>
+    </section>
 
-      <section class="info-block">
-        <h2>Beyond work</h2>
+    <section>
+      <h2>Beyond work</h2>
+      <div>
         <p>Outside of work, you’ll often find me surfing along the Southern California coast or making pottery. I’m fascinated by neuroscience, consciousness, and the mind-body connection.</p>
-      </section>
+      </div>
+    </section>
 
-      <section class="info-block">
-        <h2>Education</h2>
+    <section>
+      <h2>Education</h2>
+      <div>
         <ul>
           <li>
             <strong>Master of Science in Computational Science, Mathematics and Engineering</strong>
@@ -89,11 +102,11 @@
             <span class="school">University of Notre Dame · 2019</span>
           </li>
         </ul>
-      </section>
-    </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="container">
+  <footer>
     <h2>Get in touch</h2>
     <nav class="contact-links" aria-label="Contact">
       <a href="mailto:kailee.madden@gmail.com">Email</a>
